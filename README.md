@@ -59,7 +59,7 @@ expensetracker/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/ExpenseMate.git
+   git clone https://github.com/Chetanya151/ExpenseMate.git
    ```
 
 2. Open the project folder:
