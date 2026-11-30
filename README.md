@@ -1,6 +1,6 @@
-# ExpenseMate – Personal Expense Tracker
+# Expense-Tracker – Personal Expense Tracker
 
-ExpenseMate is a simple personal expense tracking web application built using Java and Spring Boot. It helps users manage their daily income and expenses, monitor their spending, and keep track of their overall balance through a clean and user-friendly dashboard.
+Expense-Tracker is a simple personal expense tracking web application built using Java and Spring Boot. It helps users manage their daily income and expenses, monitor their spending, and keep track of their overall balance through a clean and user-friendly dashboard.
 
 ## Features
 
@@ -59,13 +59,13 @@ expensetracker/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Chetanya151/ExpenseMate.git
+   git clone https://github.com/Chetanya151/Expense-Tracker.git
    ```
 
 2. Open the project folder:
 
    ```bash
-   cd ExpenseMate
+   cd Expense-Tracker
    ```
 
 3. Run the application on Windows:
@@ -82,7 +82,7 @@ expensetracker/
 
 ## Data Storage
 
-ExpenseMate currently uses a local JSON file (`data/transactions.json`) to store transaction records.
+Expense-Tracker currently uses a local JSON file (`data/transactions.json`) to store transaction records.
 
 The data file is created automatically when the application runs for the first time.
 
@@ -113,4 +113,4 @@ Through this project, I explored:
 
 ---
 
-**ExpenseMate** – Take control of your money, one transaction at a time.
+**Expense-Tracker** – Take control of your money, one transaction at a time.
